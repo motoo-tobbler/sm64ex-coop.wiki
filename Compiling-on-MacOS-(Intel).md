@@ -11,6 +11,9 @@ After installing homebrew, enter this command in the terminal to install package
 brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofile coreutils
 ```
 
+You may encounter ERRORS if you use an outdated MacOS (e.g. High Sierra, Mojave, Catalina and so forth).
+To compile on these versions, follow the steps [here](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#compiling-on-an-outdated-macos).
+
 ### Obtain the source code.
 
 ```
@@ -44,3 +47,21 @@ OSX_BUILD must be specified to be 1.
 ```
 ./build/us_pc/sm64.us.f3dex2e
 ```
+
+### Compiling on an outdated MacOS
+While compiling, you may encounter some errors like:
+
+* `gmake: cpp-9: No such file or directory`
+
+* `build/us_pc/level_rules.mk: No such file or directory`
+
+To solve this problem, enter these commands in the terminal to install the missing packages:
+
+```
+brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils isl@0.18
+```
+```
+brew install gmp libmpc lz4 mpfr xz zstd mingw-w64 gcc@9 gcc --ignore-dependencies
+```
+
+Now you may continue to [compile](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#compile-the-game) the game.
