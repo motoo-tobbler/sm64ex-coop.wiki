@@ -55,7 +55,7 @@ While compiling, you may encounter some errors like:
 
 * `build/us_pc/level_rules.mk: No such file or directory`
 
-To solve this problem, enter these commands in the terminal to install the missing packages:
+To solve these problems, enter the following commands in the terminal to install the missing packages:
 
 ```
 brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils isl@0.18
