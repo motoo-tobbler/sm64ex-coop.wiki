@@ -12,6 +12,7 @@ brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofil
 ```
 
 You may encounter ERRORS if you use an outdated MacOS (e.g. High Sierra, Mojave, Catalina and so forth).
+
 To compile on these versions, follow the steps [here](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#compiling-on-an-outdated-macos).
 
 ### Obtain the source code.
@@ -49,7 +50,7 @@ OSX_BUILD must be specified to be 1.
 ```
 
 ### Compiling on an outdated MacOS
-While compiling, you may encounter some errors like:
+While compiling on an outdated MacOS version, you are likely to encounter errors like these:
 
 * `gmake: cpp-9: No such file or directory`
 
