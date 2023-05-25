@@ -8,7 +8,7 @@ Follow the Homebrew installation instructions [here](https://brew.sh/), pasting 
 After installing homebrew, enter this command in the terminal to install packages necessary to build sm64ex:
 
 ```
-brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofile coreutils
+brew install make mingw-w64 gcc gcc@9 sdl2 pkg-config glew glfw3 libusb audiofile cmake coreutils
 ```
 
 You may encounter ERRORS if you use an outdated MacOS (e.g. High Sierra, Mojave, Catalina and so forth).
@@ -59,7 +59,7 @@ While compiling on an outdated MacOS version, you are likely to encounter errors
 To solve these problems, enter the following commands in the terminal to install the missing packages:
 
 ```
-brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils isl@0.18
+brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils cmake isl@0.18
 ```
 ```
 brew install gmp libmpc lz4 mpfr xz zstd mingw-w64 gcc@9 gcc --ignore-dependencies
