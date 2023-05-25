@@ -65,4 +65,4 @@ brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils isl@0.18
 brew install gmp libmpc lz4 mpfr xz zstd mingw-w64 gcc@9 gcc --ignore-dependencies
 ```
 
-Now you may continue to [compile](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#compile-the-game) the game.
+Now you may continue to [compile](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#obtain-the-source-code) the game.
