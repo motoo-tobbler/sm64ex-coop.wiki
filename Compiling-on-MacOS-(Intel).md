@@ -24,7 +24,7 @@ cd sm64ex-coop
 ### Compiling libjuice
 Run the following script to compile the libjuice library:
 ```
-./mac-intel-essential.sh
+sh mac-intel-essential.sh
 ```
 
 ### Copy baserom(s) for asset extraction.
