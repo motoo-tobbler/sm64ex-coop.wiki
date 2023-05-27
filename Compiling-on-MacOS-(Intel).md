@@ -64,10 +64,10 @@ While compiling on an outdated MacOS version, you are likely to encounter errors
 To solve these problems, enter the following commands in the terminal to install the missing packages:
 
 ```
-brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils cmake isl@0.18
+brew install make sdl2 pkg-config glew glfw3 libusb audiofile coreutils cmake isl@0.18 gmp libmpc lz4 mpfr xz zstd
 ```
 ```
-brew install gmp libmpc lz4 mpfr xz zstd mingw-w64 gcc@9 gcc --ignore-dependencies
+brew install mingw-w64 gcc@9 gcc --ignore-dependencies
 ```
 
 Now you may continue to [compile](https://github.com/motoo-tobbler/sm64ex-coop/wiki/Compiling-on-MacOS-(Intel)#obtain-the-source-code) the game.
