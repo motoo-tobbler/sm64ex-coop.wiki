@@ -21,7 +21,7 @@ To compile on these versions, follow the steps [here](https://github.com/motoo-t
 git clone https://github.com/djoslin0/sm64ex-coop.git
 cd sm64ex-coop
 ```
-### Compile libjuice
+### Assembling libjuice
 Run the following script to compile the libjuice library:
 ```
 sh mac-intel-essential.sh
