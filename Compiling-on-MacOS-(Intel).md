@@ -54,6 +54,8 @@ OSX_BUILD must be specified to be 1.
 ./build/us_pc/sm64.us.f3dex2e
 ```
 
+***
+
 ### Compiling on an outdated MacOS
 While compiling on an outdated MacOS version, you are likely to encounter errors like these:
 
