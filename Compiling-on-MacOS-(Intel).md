@@ -23,6 +23,7 @@ cd sm64ex-coop
 ```
 ### Assembling libjuice
 Run the following script to compile the libjuice library:
+###### Optional for MacOS 10.15 and above
 ```
 sh mac-intel-essential.sh
 ```
