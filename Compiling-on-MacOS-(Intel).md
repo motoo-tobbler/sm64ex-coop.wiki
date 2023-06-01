@@ -22,8 +22,8 @@ git clone https://github.com/djoslin0/sm64ex-coop.git
 cd sm64ex-coop
 ```
 ### Optional for MacOS 10.15 and above
-Run the following script to compile the libjuice library:
 ##### Assembling libjuice
+Run the following script to compile the libjuice library:
 ```
 sh mac-intel-essential.sh
 ```
